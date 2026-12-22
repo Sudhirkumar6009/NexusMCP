@@ -18,7 +18,7 @@ _Transform natural language into reliable multi-service workflows_
 ---
 
 ## Overview
-
+## Overview
 NexusMCP is a full-stack workflow automation platform that converts natural language prompts into executable multi-service flows. It combines a Next.js UI, an Express API, and Python-based agent/connectors services to plan, validate, and orchestrate tool calls across Jira, GitHub, Slack, Google Sheets, and Gmail.
 
 ### Core capabilities
